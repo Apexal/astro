@@ -24,11 +24,7 @@ async function loadLocalImage(src: string, url: URL) {
 		return undefined;
 	}
 
-	try {
-		return await readFile(fileUrl);
-	} catch {
-		return undefined;
-	}
+	return await readFile(fileUrl);
 }
 
 /**
